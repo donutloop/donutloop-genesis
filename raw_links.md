@@ -13,3 +13,4 @@
 * https://blogs.nvidia.com/blog/genesis-mission-fusion-research/
 * https://www.energy.gov/undersecretaryforscience/genesis-mission/enhancing-particle-accelerators-discovery
 * https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130
+* https://newsroom.amd.com/news/amd-powered-lux-supercomputer-opens-scientific-users/
