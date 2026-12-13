@@ -21,3 +21,6 @@
 * https://as.cornell.edu/news/cornell-collaborate-genesis-mission-project-advance-quantum-computing-ai
 * https://www.psu.edu/news/university-park/story/researchers-building-manufacturing-ai-can-explain-reasoning-engineers
 * https://engineering.oregonstate.edu/all-stories/oregon-state-and-pnnl-win-doe-genesis-mission-award-ai-powered-subsurface-modeling
+* https://www.anl.gov/article/argonne-expands-scientific-computing-resources-for-does-genesis-mission
+* https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-resource-library
+* https://events.cmu.edu/event/37367-building-a-new-era-of-discovery-the-genesis
