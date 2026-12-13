@@ -11,3 +11,5 @@
 * https://www.llnl.gov/article/55306/national-security-scientific-discovery-llnl-advances-genesis-mission-its-first-year
 * https://news.fnal.gov/2026/11/energy-genesis-assembles-avengers-to-accelerate-american-science/
 * https://blogs.nvidia.com/blog/genesis-mission-fusion-research/
+* https://www.energy.gov/undersecretaryforscience/genesis-mission/enhancing-particle-accelerators-discovery
+* https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130
