@@ -19,3 +19,4 @@
 * https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/
 * https://news.cornell.edu/stories/2026/11/cornell-collaborate-genesis-mission-project-advance-quantum-computing-ai
 * https://as.cornell.edu/news/cornell-collaborate-genesis-mission-project-advance-quantum-computing-ai
+* https://www.psu.edu/news/university-park/story/researchers-building-manufacturing-ai-can-explain-reasoning-engineers
