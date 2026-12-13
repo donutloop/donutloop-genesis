@@ -15,3 +15,4 @@
 * https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130
 * https://newsroom.amd.com/news/amd-powered-lux-supercomputer-opens-scientific-users/
 * https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html
+* https://atap.lbl.gov/news/celebrating-one-year-of-the-does-genesis-mission/
