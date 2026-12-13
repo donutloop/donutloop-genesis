@@ -16,3 +16,5 @@
 * https://newsroom.amd.com/news/amd-powered-lux-supercomputer-opens-scientific-users/
 * https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html
 * https://atap.lbl.gov/news/celebrating-one-year-of-the-does-genesis-mission/
+* https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/
+* https://news.cornell.edu/stories/2026/11/cornell-collaborate-genesis-mission-project-advance-quantum-computing-ai
