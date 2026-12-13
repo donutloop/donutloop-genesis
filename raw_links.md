@@ -18,3 +18,4 @@
 * https://atap.lbl.gov/news/celebrating-one-year-of-the-does-genesis-mission/
 * https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/
 * https://news.cornell.edu/stories/2026/11/cornell-collaborate-genesis-mission-project-advance-quantum-computing-ai
+* https://as.cornell.edu/news/cornell-collaborate-genesis-mission-project-advance-quantum-computing-ai
