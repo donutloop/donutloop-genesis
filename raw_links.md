@@ -10,3 +10,4 @@
 * https://cset.georgetown.edu/article/biodata-matters-for-the-genesis-mission/
 * https://www.llnl.gov/article/55306/national-security-scientific-discovery-llnl-advances-genesis-mission-its-first-year
 * https://news.fnal.gov/2026/11/energy-genesis-assembles-avengers-to-accelerate-american-science/
+* https://blogs.nvidia.com/blog/genesis-mission-fusion-research/
