@@ -5,3 +5,9 @@
 * https://science.arizona.edu/news/u-researcher-explores-how-ai-could-accelerate-nuclear-physics-research
 * https://www.ibm.com/quantum/blog/genesis-first-anniversary
 * https://news.fnal.gov/2026/11/femtomind-advances-genesis-mission-at-the-proton-scale/
+* https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-one-year
+* 
+https://www.anl.gov/article/argonne-puts-the-genesis-mission-to-work-in-its-first-year
+* https://cset.georgetown.edu/article/biodata-matters-for-the-genesis-mission/
+* https://www.llnl.gov/article/55306/national-security-scientific-discovery-llnl-advances-genesis-mission-its-first-year
+* https://news.fnal.gov/2026/11/energy-genesis-assembles-avengers-to-accelerate-american-science/
